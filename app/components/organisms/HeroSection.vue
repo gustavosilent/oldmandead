@@ -41,7 +41,28 @@ const { targetRef } = useParallax(0.4)
         <div class="flex items-center gap-md px-md">
           <span class="text-on-surface/50 font-label-sm text-label-sm">LIKE IS WAS YESTERDAY —</span>
           <div class="flex gap-sm">
-            <!-- URL'S TO STREAMING -->
+            <a 
+              href="https://www.deezer.com/fr/album/1004033581" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="text-on-surface hover:text-primary transition-colors"
+              aria-label="Listen on Deezer"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" class="inline-block">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm4.5 15.5l-2.5 2.5-2-2.5-2.5 2.5-2-2.5-2.5 2.5-2-2.5-2.5 2.5-2-2.5 2.5-2.5"/>
+              </svg>
+            </a>
+            <a 
+              href="https://open.spotify.com/intl-fr/track/4qB20uyI7nsisbnAlJMoZa" 
+              target="_blank" 
+              rel="noopener noreferrer" 
+              class="text-on-surface hover:text-primary transition-colors"
+              aria-label="Listen on Spotify"
+            >
+              <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" viewBox="0 0 24 24" fill="currentColor" class="inline-block">
+                <path d="M12 0C5.373 0 0 5.373 0 12s5.373 12 12 12 12-5.373 12-12S18.627 0 12 0zm5.5 16.5l-1.5-1.5-4 4-4-4-1.5 1.5 5.5-5.5 5.5 5.5z"/>
+              </svg>
+            </a>
           </div>
         </div>
       </div>
