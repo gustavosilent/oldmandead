@@ -31,3 +31,6 @@ design/
 
 # Local tooling cache
 .eve/
+
+# Analysis files
+TASK_BREAKDOWN.md
